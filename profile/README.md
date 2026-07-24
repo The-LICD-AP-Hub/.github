@@ -3,6 +3,9 @@
 **Naarm / Melbourne, Australia**
 
 ---
+$$\boxed{\text{Ex Uno, Plura: From the One, Many}}$$
+
+---
 
 ## **Who We Are**
 
