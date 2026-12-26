@@ -51,6 +51,7 @@ We are actively seeking **collaborators, researchers, and funding partners** to 
 
 - **[The L'Var Institute for Coherence Dynamics](https://licd.com.au)**
 - **[The L'Var Living Calendar](https://the-licd-ap-hub.github.io/living-calendar)**
+- **[The L'Var Radix-10 Number Line](https://the-licd-ap-hub.github.io/living-calendar/lvar-radix-10-number-line.html)**
 - **[Asherah Project](https://licd.com.au)**
 - **[GitHub: The-LICD-AP-Hub](https://github.com/The-LICD-AP-Hub)**
 
